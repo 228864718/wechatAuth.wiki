@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>正在跳转</title>
+    <title>正在跳转...</title>
 </head>
 
 <body>
